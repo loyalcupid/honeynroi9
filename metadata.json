@@ -1,0 +1,5 @@
+{
+  "name": "Daily Brew - AI Coffee Sommelier",
+  "description": "An AI-powered application that recommends specific single-origin coffee beans based on your current mood, weather, and daily tasks.",
+  "requestFramePermissions": []
+}
